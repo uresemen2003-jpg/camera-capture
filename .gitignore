@@ -1,0 +1,4 @@
+/storage/*
+!/storage/.htaccess
+.env
+.DS_Store
