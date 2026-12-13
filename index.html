@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111827">
+  <title>Фото с камеры — Camera Capture</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="shell">
+  <section class="panel">
+    <div class="eyebrow">CAMERA CAPTURE · GITHUB PAGES</div>
+    <h1>Сделать фотографию</h1>
+    <p class="lead">Камера включится только после нажатия кнопки и разрешения браузера. Снимок останется на вашем устройстве: этот статический сайт не отправляет фотографии на сервер.</p>
+    <div class="camera-wrap">
+      <video id="video" autoplay playsinline muted hidden></video>
+      <canvas id="canvas" hidden></canvas>
+      <div id="placeholder" class="placeholder"><span class="camera-icon">◎</span><span>Камера пока выключена</span></div>
+    </div>
+    <div class="controls">
+      <button id="start" class="button secondary" type="button">Включить камеру</button>
+      <button id="take" class="button" type="button" disabled>Сделать снимок</button>
+    </div>
+    <div id="previewBox" class="preview-box" hidden>
+      <h2>Предпросмотр</h2>
+      <img id="preview" alt="Предпросмотр сделанной фотографии">
+      <p class="privacy">Нажмите «Скачать снимок», чтобы сохранить фотографию на своё устройство.</p>
+      <button id="download" class="button" type="button">Скачать снимок</button>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <p class="privacy">Без автоматической съёмки, фоновой записи или отправки. Вы сами управляете камерой и снимком.</p>
+  </section>
+</main>
+<script src="assets/pages-camera.js" defer></script>
+</body>
+</html>
